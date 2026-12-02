@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Mididoddi Praneeth**, a final-year B.Tech Information Technology student at MLR Institute of Technology, Hyderabad.
 
-**Live site:** portfolio0707.vercel.app
+**Live site:** https://portfolio0707.vercel.app/
 
 ## About
 
