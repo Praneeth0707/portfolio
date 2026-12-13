@@ -1,64 +1,59 @@
-# MIDIDODDI PRANEETH | Portfolio
+# Praneeth M. — Portfolio
 
-Personal portfolio website of **Mididoddi Praneeth**, a final-year B.Tech Information Technology student at MLR Institute of Technology, Hyderabad.
+Personal portfolio for **Mididoddi Praneeth**, a B.Tech Information Technology student at MLR Institute of Technology in Hyderabad.
 
-**Live site:** https://portfolio0707.vercel.app/
+**Live site:** [portfolio0707.vercel.app](https://portfolio0707.vercel.app/)
 
 ## About
 
-I enjoy building software and learning by making real projects. I'm learning Python and also work with Java and SQL. This website shows my projects, certificates and resume in one place.
+I build practical software and enjoy learning by taking projects from an idea to a deployed product. This portfolio brings together my projects, skills, certificates, and resume.
+
+## Featured work
+
+| Project | Description | Links |
+| --- | --- | --- |
+| **LearnByPNX** | Guided learning platform with practice, exams, and interactive tools. | [Live](https://learnbypnx.vercel.app/) · [Code](https://github.com/Praneeth0707/Learnbypnx) |
+| **PulseGuard** | API log monitoring and anomaly detection. | [Live](https://pluseguard-gcatfzr4ycpzkvazm55tfe.streamlit.app/) · [Code](https://github.com/Praneeth0707/pluseguard) |
+| **QuantLens** | Trading strategy backtester and portfolio risk analyzer. | [Live](https://quantlens-0707.streamlit.app/) · [Code](https://github.com/Praneeth0707/quantlens) |
+| **DocuMind AI** | AI study assistant for PDFs, summaries, and quizzes. | [Live](https://documind-ai-hxdls3xqmypsehqfeacsyl.streamlit.app/) · [Code](https://github.com/Praneeth0707/documind-ai) |
+| **SkillAtlas** | Beginner-friendly learning paths built as a college project. | [Live](https://skillatlas-lovat.vercel.app/) · Private source repository |
+| **NeetCode Solutions** | Python submissions for data structures and algorithms practice, synced from NeetCode.io. | [Submissions](https://github.com/Praneeth0707/neetcode-submissions) |
 
 ## Features
 
-- Animated 3D background that reacts to scrolling and mouse movement
-- Projects section that scrolls sideways, with **Live demo** and **GitHub repo** buttons
-- Certificates shown as flip cards, with a full-size view and verification links where available
-- **View resume** button that opens my resume
-- Responsive layout for desktop and mobile
-- Respects the visitor's light or dark mode and reduced-motion setting
-
-## Projects
-
-| Project | Description | Links |
-|---|---|---|
-| **PulseGuard** | Real-time API log monitoring and anomaly detection | [Live](https://pluseguard-gcatfzr4ycpzkvazm55tfe.streamlit.app/) · [Code](https://github.com/Praneeth0707/pluseguard) |
-| **QuantLens** | Trading strategy backtester and portfolio risk analyzer | [Live](https://quantlens-0707.streamlit.app/) · [Code](https://github.com/Praneeth0707/quantlens) |
-| **DocuMind AI v2.0** | AI study assistant that answers questions from uploaded PDFs | [Live](https://documind-ai-hxdls3xqmypsehqfeacsyl.streamlit.app/) · [Code](https://github.com/Praneeth0707/documind-ai) |
+- Responsive layout with light/dark theme support and reduced-motion preferences
+- Project cards linking to live demos and source repositories
+- Certificate gallery with verification links where available
+- Resume preview and download
+- Scroll-responsive visual effects and a Three.js background
 
 ## Built with
 
-HTML, CSS, JavaScript and [Three.js](https://threejs.org/) for the 3D background. No build step is needed. Hosted on GitHub Pages.
-
-## Project structure
-
-```
-.
-├── index.html                          # The whole website (HTML, CSS, JavaScript)
-├── assets/
-│   ├── certs/                          # Certificate images
-│   ├── resume-page.jpg                 # Resume preview shown on the site
-│   └── Mididoddi_Praneeth_Resume.pdf   # Resume PDF
-├── .nojekyll
-└── README.md
-```
+HTML, CSS, JavaScript, and [Three.js](https://threejs.org/). The site is a static page with no build step and is deployed on Vercel.
 
 ## Run locally
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Praneeth0707/Praneeth0707.github.io.git
+   git clone https://github.com/Praneeth0707/portfolio.git
+   cd portfolio
    ```
-2. Open the folder in VS Code.
-3. Open `index.html` in your browser, or right-click it and choose **Open with Live Server** if you have that extension.
+2. Open `index.html` in a browser, or use a local static server such as VS Code Live Server.
 
-## Deploy on GitHub Pages
+## Deployment
 
-1. Push the files to the `main` branch.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. The site goes live after a minute or two.
+The live site is hosted on Vercel. The Vercel project is connected to this repository and deploys changes pushed to its configured production branch.
+
+## Repository structure
+
+```text
+.
+├── index.html
+└── README.md
+```
 
 ## Contact
 
-- Email: praneeth0725@gmail.com
+- Email: [praneeth0725@gmail.com](mailto:praneeth0725@gmail.com)
 - GitHub: [Praneeth0707](https://github.com/Praneeth0707)
+- Portfolio: [portfolio0707.vercel.app](https://portfolio0707.vercel.app/)
