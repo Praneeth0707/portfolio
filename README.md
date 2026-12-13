@@ -16,7 +16,6 @@ I build practical software and enjoy learning by taking projects from an idea to
 | **PulseGuard** | API log monitoring and anomaly detection. | [Live](https://pluseguard-gcatfzr4ycpzkvazm55tfe.streamlit.app/) · [Code](https://github.com/Praneeth0707/pluseguard) |
 | **QuantLens** | Trading strategy backtester and portfolio risk analyzer. | [Live](https://quantlens-0707.streamlit.app/) · [Code](https://github.com/Praneeth0707/quantlens) |
 | **DocuMind AI** | AI study assistant for PDFs, summaries, and quizzes. | [Live](https://documind-ai-hxdls3xqmypsehqfeacsyl.streamlit.app/) · [Code](https://github.com/Praneeth0707/documind-ai) |
-| **SkillAtlas** | Beginner-friendly learning paths built as a college project. | [Live](https://skillatlas-lovat.vercel.app/) · Private source repository |
 | **NeetCode Solutions** | Python submissions for data structures and algorithms practice, synced from NeetCode.io. | [Submissions](https://github.com/Praneeth0707/neetcode-submissions) |
 
 ## Features
